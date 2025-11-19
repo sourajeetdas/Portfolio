@@ -1,0 +1,19 @@
+body{
+    background: #f0327b;
+    margin: 0;
+}
+
+#main-div{
+    background: rgb(215, 117, 25)2f6;
+    width: 70%;
+    height: 600px;
+    /* margin-top: 0; */
+    margin-left: 15%;
+}
+
+#name{
+    color: #bfea14;
+    text-align: center;
+    border: solid #000000 5px;
+    /* margin-top: 10px; */
+}
